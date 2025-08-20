@@ -161,8 +161,8 @@ class PiicoDev_RFID(object):
                         bits = n * 8
                     if n == 0:
                         n = 1
-                    elif n > 16:
-                        n = 16
+                    elif n > 32:
+                        n = 32
 
                     for _ in range(n):
                         recv.append(self._rreg(_REG_FIFO_DATA))

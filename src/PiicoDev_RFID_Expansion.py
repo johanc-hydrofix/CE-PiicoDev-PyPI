@@ -22,8 +22,8 @@ _TAG_CMD_REQIDL  = 0x26
 
 # NTAG
 _NTAG_NO_BYTES_PER_PAGE = 4
-_NTAG_PAGE_ADR_MIN = 4 # user memory is 4 to 39 for NTAG213 so that allows for 144 characters.  So that's 36 pages
-_NTAG_PAGE_ADR_MAX = 39
+_NTAG_PAGE_ADR_MIN = 4  # user memory is 4 to 129 for NTAG215 so that allows for 144 characters.  So that's 36 pages
+_NTAG_PAGE_ADR_MAX = 129
 
 # Classic
 _TAG_AUTH_KEY_A = 0x60
@@ -33,7 +33,7 @@ _CLASSIC_ADR = [1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24,
 
 # PiicoDev Merge NTAG & Classic
 _SLOT_NO_MIN = 0
-_SLOT_NO_MAX = 35
+_SLOT_NO_MAX = 125  # increase from 35 to 125 to allow full NTAG215 memory access
 
 # Required for Classic Tag only - Select a specific tag for reading & writing
 def _classicSelectTag(self, ser):

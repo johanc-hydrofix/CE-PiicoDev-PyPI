@@ -10,7 +10,9 @@ sudo pip3 install piicodev
 
 
 ## Changes
-
+	- v1.10.0-hf1
+		- Remove non RFID device support
+		- Change RFID library to support NTAG215 pages and 32bit return values
 	- v1.10.0
 		- Add support for PiicoDev Ultrasonic Rangefinder
 		- Remove debug messages from PiicoDev_Servo.py

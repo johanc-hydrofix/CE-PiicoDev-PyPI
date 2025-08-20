@@ -26,6 +26,10 @@ wheels/
 pip-wheel-metadata/
 share/python-wheels/
 *.egg-info/
+.venv/
+.venv-test/
+.env/
+.env*/
 .installed.cfg
 *.egg
 MANIFEST

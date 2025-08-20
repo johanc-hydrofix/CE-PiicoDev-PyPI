@@ -15,7 +15,7 @@ if _SYSNAME == 'microbit':
     from microbit import i2c
     from utime import sleep_ms
     
-elif _SYSNAME == 'Linux':
+elif _SYSNAME in ('Linux', 'Darwin'):
     from smbus2 import SMBus, i2c_msg
     from time import sleep
     from math import ceil
